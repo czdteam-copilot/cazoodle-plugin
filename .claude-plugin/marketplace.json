@@ -1,0 +1,24 @@
+{
+  "name": "cazoodle-staging",
+  "owner": {
+    "name": "Cazoodle",
+    "url": "https://www.cazoodle.com"
+  },
+  "metadata": {
+    "description": "Cazoodle plugins: MCP connectors with their workflow skills."
+  },
+  "plugins": [
+    {
+      "name": "academic-online",
+      "source": "./plugins/academic-online",
+      "description": "Find researchers, units, institutions and collaboration networks in Academic Online, with ready-made research-discovery workflows.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Academic Online",
+        "url": "https://academic.online"
+      },
+      "homepage": "https://academic.online",
+      "category": "Research"
+    }
+  ]
+}

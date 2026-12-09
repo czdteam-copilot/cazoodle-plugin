@@ -1,0 +1,10 @@
+{
+  "name": "academic-online",
+  "displayName": "Academic Online",
+  "version": "0.1.0",
+  "description": "Find researchers, units, institutions and collaboration networks in Academic Online, with ready-made research-discovery workflows.",
+  "author": {
+    "name": "Academic Online",
+    "url": "https://academic.online"
+  }
+}

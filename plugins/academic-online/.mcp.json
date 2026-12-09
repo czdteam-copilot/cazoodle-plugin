@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "aol-mcp": {
+      "type": "http",
+      "url": "https://mcp-server-dev.academic.online/mcp"
+    }
+  }
+}
