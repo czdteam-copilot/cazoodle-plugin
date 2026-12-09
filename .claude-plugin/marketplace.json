@@ -1,0 +1,24 @@
+{
+  "name": "cazoodle-staging",
+  "owner": {
+    "name": "Cazoodle",
+    "url": "https://www.cazoodle.com"
+  },
+  "metadata": {
+    "description": "Cazoodle plugins: MCP connectors with their workflow skills."
+  },
+  "plugins": [
+    {
+      "name": "cazoodle-plugin",
+      "source": "./plugins/cazoodle-plugin",
+      "description": "Two connectors developed by Cazoodle Inc. with ready-made workflows. Academic Online: find researchers, units, institutions and collaboration networks. GrantForward: find grants, pre-solicitations, awards and sponsors.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Cazoodle",
+        "url": "https://www.cazoodle.com"
+      },
+      "homepage": "https://www.cazoodle.com",
+      "category": "Research"
+    }
+  ]
+}
